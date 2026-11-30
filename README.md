@@ -1,6 +1,6 @@
 # Kevin Daniel Guerrero Barragán
 
-Mathematician | MSc in Mathematics | University Lecturer
+Mathematician | MSc in Mathematics | Data Science, Machine Learning & Deep Learning | University Lecturer
 
 My background is in mathematics, with a particular interest in machine learning, deep learning, statistical modeling, and their mathematical foundations.
 
@@ -37,8 +37,24 @@ Experimental study of two Transformer architectures implemented from scratch in 
 
 The project includes large-scale training, statistical analysis, and evaluation of compositional generalization.
 
-## Current Research
+### [Probabilistic Music Recommendation with Gaussian Mixture Models](https://github.com/Kevin182-gue/probabilistic-music-recommendation)
+
+A probabilistic music recommendation system based on 113,842 Spotify track records, Gaussian Mixture Models, and Kullback-Leibler divergence.
+
+The project combines dimensionality reduction, probabilistic modeling, supervised learning, and statistical analysis.
+
+## Mathematical Research
+
+### Master's Thesis — Ongoing
 
 **Geometric Vector Fields on Statistical Manifolds and Alpha-Connections**
 
-Master's thesis focused on differential geometry and information geometry, particularly the study of geometric vector fields and dualistic structures on statistical manifolds.
+Research focused on information geometry, differential geometry, dualistic structures, and geometric vector fields on statistical manifolds.
+
+### [Undergraduate Thesis — 2023](https://github.com/Kevin182-gue/riemannian-geometry-research)
+
+**Geometric Vector Fields, Ricci Tensor and Applications**
+
+Research on Riemannian geometry, Killing and 2-Killing vector fields, curvature tensors, and Ricci solitons.
+
+Pontificia Universidad Javeriana.
