@@ -1,6 +1,6 @@
 # Kevin Daniel Guerrero Barragán
 
-Mathematician | MSc Candidate in Mathematics | University Lecturer
+Mathematician | MSc in Mathematics | University Lecturer
 
 My background is in mathematics, with a particular interest in machine learning, deep learning, statistical modeling, and their mathematical foundations.
 
